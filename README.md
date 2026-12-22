@@ -1,40 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# React Animation
 
-## Getting Started
+CSS 애니메이션 코드를 수정하고 변경된 결과를 바로 확인할 수 있는 사이트
 
-First, run the development server:
+## 사용 방법
 
-```bash
+### 1. 애니메이션 선택
+
+왼쪽 목록에서 원하는 효과를 선택한다.
+오른쪽에 선택한 효과의 미리보기와 CSS 코드가 표시된다.
+
+### 2. 코드 수정
+
+**Bounce**를 선택한 후 편집기에서 `scale(1.1)`을 `scale(1.5)`로 변경한다.
+미리보기 상자에 마우스를 올리면 기존 크기의 1.5배로 확대된다.
+
+## 미리보기
+
+[애니메이션 목록](src/animations/AnimationLibrary.ts)에 효과별로 이름과 CSS 코드를 저장한다.
+[Ace Editor](src/components/AnimationDisplay.tsx)에서 코드를 수정할 때마다 변경된 값을 미리보기 상자의 스타일에 적용한다.
+
+## 실행 방법
+
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
-
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
-
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
-
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+대소문자를 구분하는 환경에서는 `animationLibrary`로 작성된 import 경로를 실제 파일명인 `AnimationLibrary.ts`에 맞게 수정해야 한다.
